@@ -40,11 +40,11 @@ This documentation provides a step-by-step guide for setting up, running, and un
 
 **3. Start the development server:**
 
-`yarn start`
+`yarn run dev`
 
 **4. Build the project for production:**
 
-`yarn build`
+`yarn run build`
 
 
 ## 4. Project Structure
